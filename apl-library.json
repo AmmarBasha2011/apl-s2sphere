@@ -1,0 +1,20 @@
+{
+  "name": "s2sphere",
+  "package": "s2sphere",
+  "version": "1.0.0",
+  "title": "مكتبة s2sphere — مكتبة s2sphere للغة APL للغة APL",
+  "description": "مكتبة s2sphere للغة APL. كلمات عربية للغة APL تلف حزمة s2sphere.",
+  "entry": "s2sphere_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "s2sphere"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "s2sphere"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-s2sphere"
+}

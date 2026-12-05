@@ -1,0 +1,302 @@
+# مكتبة s2sphere للغة APL
+
+مكتبة s2sphere للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `s2sphere`.
+
+## التثبيت
+
+```
+عمار مكتبة تحميل s2sphere
+```
+
+أو من داخل مشروعك:
+
+```apl
+استورد s2sphere
+```
+
+## الاستخدام
+
+المكتبة بتلف حزمة Python اسمها `s2sphere`، فلازم تكون متسطبة:
+
+```
+pip install s2sphere
+```
+
+## الكلمات اللي بتضيفها
+
+**272 عنصراً عربياً** (الدوال: 255، الثوابت: 17).
+
+| الكلمة | تقابل في Python | النوع |
+|---|---|---|
+| `س_2_سفير_سفير_اري` | `s2sphere.sphere.area` | دالة |
+| `س_2_سفير_سفير_اري_متري` | `s2sphere.sphere.AreaMetric` | دالة |
+| `س_2_سفير_سفير_انجل` | `s2sphere.sphere.Angle` | دالة |
+| `س_2_سفير_سفير_انجل_فروم_ديجريس` | `s2sphere.sphere.Angle.from_degrees` | دالة |
+| `س_2_سفير_سفير_انجل_فروم_راديانس` | `s2sphere.sphere.Angle.from_radians` | دالة |
+| `س_2_سفير_سفير_بوينت` | `s2sphere.sphere.Point` | دالة |
+| `س_2_سفير_سفير_بوينت_ابس` | `s2sphere.sphere.Point.abs` | دالة |
+| `س_2_سفير_سفير_بوينت_انجل` | `s2sphere.sphere.Point.angle` | دالة |
+| `س_2_سفير_سفير_بوينت_دوت_برود` | `s2sphere.sphere.Point.dot_prod` | دالة |
+| `س_2_سفير_سفير_بوينت_كروس_برود` | `s2sphere.sphere.Point.cross_prod` | دالة |
+| `س_2_سفير_سفير_بوينت_لارجيست_ابس_كومبونينت` | `s2sphere.sphere.Point.largest_abs_component` | دالة |
+| `س_2_سفير_سفير_بوينت_نورم` | `s2sphere.sphere.Point.norm` | دالة |
+| `س_2_سفير_سفير_بوينت_نورم_2` | `s2sphere.sphere.Point.norm2` | دالة |
+| `س_2_سفير_سفير_بوينت_نورماليز` | `s2sphere.sphere.Point.normalize` | دالة |
+| `س_2_سفير_سفير_جلب_ف_اكسيس` | `s2sphere.sphere.get_v_axis` | دالة |
+| `س_2_سفير_سفير_جلب_ف_نورم` | `s2sphere.sphere.get_v_norm` | دالة |
+| `س_2_سفير_سفير_جلب_نورم` | `s2sphere.sphere.get_norm` | دالة |
+| `س_2_سفير_سفير_جلب_و_اكسيس` | `s2sphere.sphere.get_u_axis` | دالة |
+| `س_2_سفير_سفير_جلب_و_نورم` | `s2sphere.sphere.get_u_norm` | دالة |
+| `س_2_سفير_سفير_جيرارد_اري` | `s2sphere.sphere.girard_area` | دالة |
+| `س_2_سفير_سفير_دريم` | `s2sphere.sphere.drem` | دالة |
+| `س_2_سفير_سفير_روبوست_كروس_برود` | `s2sphere.sphere.robust_cross_prod` | دالة |
+| `س_2_سفير_سفير_ريجيون_كوفيرير` | `s2sphere.sphere.RegionCoverer` | دالة |
+| `س_2_سفير_سفير_ريجيون_كوفيرير_جلب_سيمبل_كوفيرينج` | `s2sphere.sphere.RegionCoverer.get_simple_covering` | دالة |
+| `س_2_سفير_سفير_ريجيون_كوفيرير_جلب_كوفيرينج` | `s2sphere.sphere.RegionCoverer.get_covering` | دالة |
+| `س_2_سفير_سفير_ريجيون_كوفيرير_جلب_ينتيريور_كوفيرينج` | `s2sphere.sphere.RegionCoverer.get_interior_covering` | دالة |
+| `س_2_سفير_سفير_ريجيون_كوفيرير_فلود_فيل` | `s2sphere.sphere.RegionCoverer.flood_fill` | دالة |
+| `س_2_سفير_سفير_سطر_ينتيرفال` | `s2sphere.sphere.LineInterval` | دالة |
+| `س_2_سفير_سفير_سطر_ينتيرفال_ابروكس_يكوالس` | `s2sphere.sphere.LineInterval.approx_equals` | دالة |
+| `س_2_سفير_سفير_سطر_ينتيرفال_اتحاد` | `s2sphere.sphere.LineInterval.union` | دالة |
+| `س_2_سفير_سفير_سطر_ينتيرفال_تقاطع` | `s2sphere.sphere.LineInterval.intersection` | دالة |
+| `س_2_سفير_سفير_سطر_ينتيرفال_جلب_سينتير` | `s2sphere.sphere.LineInterval.get_center` | دالة |
+| `س_2_سفير_سفير_سطر_ينتيرفال_جلب_طول` | `s2sphere.sphere.LineInterval.get_length` | دالة |
+| `س_2_سفير_سفير_سطر_ينتيرفال_فروم_بوينت_زوج` | `s2sphere.sphere.LineInterval.from_point_pair` | دالة |
+| `س_2_سفير_سفير_سطر_ينتيرفال_هل_يمبتي` | `s2sphere.sphere.LineInterval.is_empty` | دالة |
+| `س_2_سفير_سفير_سطر_ينتيرفال_يحتوي` | `s2sphere.sphere.LineInterval.contains` | دالة |
+| `س_2_سفير_سفير_سطر_ينتيرفال_يكسبانديد` | `s2sphere.sphere.LineInterval.expanded` | دالة |
+| `س_2_سفير_سفير_سطر_ينتيرفال_ينتيرسيكتس` | `s2sphere.sphere.LineInterval.intersects` | دالة |
+| `س_2_سفير_سفير_سطر_ينتيرفال_ينتيريور_يحتوي` | `s2sphere.sphere.LineInterval.interior_contains` | دالة |
+| `س_2_سفير_سفير_سطر_ينتيرفال_ينتيريور_ينتيرسيكتس` | `s2sphere.sphere.LineInterval.interior_intersects` | دالة |
+| `س_2_سفير_سفير_سفير_ينتيرفال` | `s2sphere.sphere.SphereInterval` | دالة |
+| `س_2_سفير_سفير_سفير_ينتيرفال_ابروكس_يكوالس` | `s2sphere.sphere.SphereInterval.approx_equals` | دالة |
+| `س_2_سفير_سفير_سفير_ينتيرفال_اتحاد` | `s2sphere.sphere.SphereInterval.union` | دالة |
+| `س_2_سفير_سفير_سفير_ينتيرفال_بوسيتيف_ديستانك` | `s2sphere.sphere.SphereInterval.positive_distance` | دالة |
+| `س_2_سفير_سفير_سفير_ينتيرفال_تقاطع` | `s2sphere.sphere.SphereInterval.intersection` | دالة |
+| `س_2_سفير_سفير_سفير_ينتيرفال_جلب_ديريكتيد_هاوسدورف_ديستانك` | `s2sphere.sphere.SphereInterval.get_directed_hausdorff_distance` | دالة |
+| `س_2_سفير_سفير_سفير_ينتيرفال_جلب_سينتير` | `s2sphere.sphere.SphereInterval.get_center` | دالة |
+| `س_2_سفير_سفير_سفير_ينتيرفال_جلب_طول` | `s2sphere.sphere.SphereInterval.get_length` | دالة |
+| `س_2_سفير_سفير_سفير_ينتيرفال_جلب_كومبليمينت_سينتير` | `s2sphere.sphere.SphereInterval.get_complement_center` | دالة |
+| `س_2_سفير_سفير_سفير_ينتيرفال_فاست_يحتوي` | `s2sphere.sphere.SphereInterval.fast_contains` | دالة |
+| `س_2_سفير_سفير_سفير_ينتيرفال_فروم_بوينت_زوج` | `s2sphere.sphere.SphereInterval.from_point_pair` | دالة |
+| `س_2_سفير_سفير_سفير_ينتيرفال_فول` | `s2sphere.sphere.SphereInterval.full` | دالة |
+| `س_2_سفير_سفير_سفير_ينتيرفال_كومبليمينت` | `s2sphere.sphere.SphereInterval.complement` | دالة |
+| `س_2_سفير_سفير_سفير_ينتيرفال_هل_فاليد` | `s2sphere.sphere.SphereInterval.is_valid` | دالة |
+| `س_2_سفير_سفير_سفير_ينتيرفال_هل_فول` | `s2sphere.sphere.SphereInterval.is_full` | دالة |
+| `س_2_سفير_سفير_سفير_ينتيرفال_هل_يمبتي` | `s2sphere.sphere.SphereInterval.is_empty` | دالة |
+| `س_2_سفير_سفير_سفير_ينتيرفال_هل_ينفيرتيد` | `s2sphere.sphere.SphereInterval.is_inverted` | دالة |
+| `س_2_سفير_سفير_سفير_ينتيرفال_يحتوي` | `s2sphere.sphere.SphereInterval.contains` | دالة |
+| `س_2_سفير_سفير_سفير_ينتيرفال_يكسبانديد` | `s2sphere.sphere.SphereInterval.expanded` | دالة |
+| `س_2_سفير_سفير_سفير_ينتيرفال_ينتيرسيكتس` | `s2sphere.sphere.SphereInterval.intersects` | دالة |
+| `س_2_سفير_سفير_سفير_ينتيرفال_ينتيريور_يحتوي` | `s2sphere.sphere.SphereInterval.interior_contains` | دالة |
+| `س_2_سفير_سفير_سفير_ينتيرفال_ينتيريور_ينتيرسيكتس` | `s2sphere.sphere.SphereInterval.interior_intersects` | دالة |
+| `س_2_سفير_سفير_سيل` | `s2sphere.sphere.Cell` | دالة |
+| `س_2_سفير_سفير_سيل_ابروكس_اري` | `s2sphere.sphere.Cell.approx_area` | دالة |
+| `س_2_سفير_سفير_سيل_اتحاد` | `s2sphere.sphere.CellUnion` | دالة |
+| `س_2_سفير_سفير_سيل_اتحاد_جلب_اتحاد` | `s2sphere.sphere.CellUnion.get_union` | دالة |
+| `س_2_سفير_سفير_سيل_اتحاد_جلب_تقاطع` | `s2sphere.sphere.CellUnion.get_intersection` | دالة |
+| `س_2_سفير_سفير_سيل_اتحاد_جلب_ريكت_باوند` | `s2sphere.sphere.CellUnion.get_rect_bound` | دالة |
+| `س_2_سفير_سفير_سيل_اتحاد_جلب_فرق` | `s2sphere.sphere.CellUnion.get_difference` | دالة |
+| `س_2_سفير_سفير_سيل_اتحاد_دينورماليز` | `s2sphere.sphere.CellUnion.denormalize` | دالة |
+| `س_2_سفير_سفير_سيل_اتحاد_سيل_يد` | `s2sphere.sphere.CellUnion.cell_id` | دالة |
+| `س_2_سفير_سفير_سيل_اتحاد_سيل_يدس` | `s2sphere.sphere.CellUnion.cell_ids` | دالة |
+| `س_2_سفير_سفير_سيل_اتحاد_نورماليز` | `s2sphere.sphere.CellUnion.normalize` | دالة |
+| `س_2_سفير_سفير_سيل_اتحاد_نوم_سيلس` | `s2sphere.sphere.CellUnion.num_cells` | دالة |
+| `س_2_سفير_سفير_سيل_اتحاد_يحتوي` | `s2sphere.sphere.CellUnion.contains` | دالة |
+| `س_2_سفير_سفير_سيل_اتحاد_يكسباند` | `s2sphere.sphere.CellUnion.expand` | دالة |
+| `س_2_سفير_سفير_سيل_اتحاد_ينتيرسيكتس` | `s2sphere.sphere.CellUnion.intersects` | دالة |
+| `س_2_سفير_سفير_سيل_جلب_ريكت_باوند` | `s2sphere.sphere.Cell.get_rect_bound` | دالة |
+| `س_2_سفير_سفير_سيل_جلب_سينتير` | `s2sphere.sphere.Cell.get_center` | دالة |
+| `س_2_سفير_سفير_سيل_جلب_سينتير_راو` | `s2sphere.sphere.Cell.get_center_raw` | دالة |
+| `س_2_سفير_سفير_سيل_جلب_فيرتيكس` | `s2sphere.sphere.Cell.get_vertex` | دالة |
+| `س_2_سفير_سفير_سيل_جلب_فيرتيكس_راو` | `s2sphere.sphere.Cell.get_vertex_raw` | دالة |
+| `س_2_سفير_سفير_سيل_جلب_كاب_باوند` | `s2sphere.sphere.Cell.get_cap_bound` | دالة |
+| `س_2_سفير_سفير_سيل_جلب_لاتيتود` | `s2sphere.sphere.Cell.get_latitude` | دالة |
+| `س_2_سفير_سفير_سيل_جلب_لونجيتود` | `s2sphere.sphere.Cell.get_longitude` | دالة |
+| `س_2_سفير_سفير_سيل_جلب_يدج` | `s2sphere.sphere.Cell.get_edge` | دالة |
+| `س_2_سفير_سفير_سيل_جلب_يدج_راو` | `s2sphere.sphere.Cell.get_edge_raw` | دالة |
+| `س_2_سفير_سفير_سيل_سوبديفيد` | `s2sphere.sphere.Cell.subdivide` | دالة |
+| `س_2_سفير_سفير_سيل_فاك` | `s2sphere.sphere.Cell.face` | دالة |
+| `س_2_سفير_سفير_سيل_فروم_بوينت` | `s2sphere.sphere.Cell.from_point` | دالة |
+| `س_2_سفير_سفير_سيل_فروم_فاك_بوس_ليفيل` | `s2sphere.sphere.Cell.from_face_pos_level` | دالة |
+| `س_2_سفير_سفير_سيل_فروم_لات_لنج` | `s2sphere.sphere.Cell.from_lat_lng` | دالة |
+| `س_2_سفير_سفير_سيل_ليفيل` | `s2sphere.sphere.Cell.level` | دالة |
+| `س_2_سفير_سفير_سيل_متوسط_اري` | `s2sphere.sphere.Cell.average_area` | دالة |
+| `س_2_سفير_سفير_سيل_مي_ينتيرسيكت` | `s2sphere.sphere.Cell.may_intersect` | دالة |
+| `س_2_سفير_سفير_سيل_هل_ليف` | `s2sphere.sphere.Cell.is_leaf` | دالة |
+| `س_2_سفير_سفير_سيل_ورينتاتيون` | `s2sphere.sphere.Cell.orientation` | دالة |
+| `س_2_سفير_سفير_سيل_يحتوي` | `s2sphere.sphere.Cell.contains` | دالة |
+| `س_2_سفير_سفير_سيل_يد` | `s2sphere.sphere.Cell.id` | دالة |
+| `س_2_سفير_سفير_سيل_يد_2` | `s2sphere.sphere.CellId` | دالة |
+| `س_2_سفير_سفير_سيل_يد_أدنى_ويدث` | `s2sphere.sphere.CellId.min_width` | دالة |
+| `س_2_سفير_سفير_سيل_يد_أقصى_انجل_سبان` | `s2sphere.sphere.CellId.max_angle_span` | دالة |
+| `س_2_سفير_سفير_سيل_يد_أقصى_دياج` | `s2sphere.sphere.CellId.max_diag` | دالة |
+| `س_2_سفير_سفير_سيل_يد_أقصى_يدج` | `s2sphere.sphere.CellId.max_edge` | دالة |
+| `س_2_سفير_سفير_سيل_يد_إلى_بوينت` | `s2sphere.sphere.CellId.to_point` | دالة |
+| `س_2_سفير_سفير_سيل_يد_إلى_بوينت_راو` | `s2sphere.sphere.CellId.to_point_raw` | دالة |
+| `س_2_سفير_سفير_سيل_يد_إلى_توكين` | `s2sphere.sphere.CellId.to_token` | دالة |
+| `س_2_سفير_سفير_سيل_يد_إلى_فاك_يج_ورينتاتيون` | `s2sphere.sphere.CellId.to_face_ij_orientation` | دالة |
+| `س_2_سفير_سفير_سيل_يد_إلى_لات_لنج` | `s2sphere.sphere.CellId.to_lat_lng` | دالة |
+| `س_2_سفير_سفير_سيل_يد_ادفانك` | `s2sphere.sphere.CellId.advance` | دالة |
+| `س_2_سفير_سفير_سيل_يد_ادفانك_وراب` | `s2sphere.sphere.CellId.advance_wrap` | دالة |
+| `س_2_سفير_سفير_سيل_يد_التالي` | `s2sphere.sphere.CellId.next` | دالة |
+| `س_2_سفير_سفير_سيل_يد_التالي_وراب` | `s2sphere.sphere.CellId.next_wrap` | دالة |
+| `س_2_سفير_سفير_سيل_يد_بارينت` | `s2sphere.sphere.CellId.parent` | دالة |
+| `س_2_سفير_سفير_سيل_يد_بداية` | `s2sphere.sphere.CellId.begin` | دالة |
+| `س_2_سفير_سفير_سيل_يد_بريف` | `s2sphere.sphere.CellId.prev` | دالة |
+| `س_2_سفير_سفير_سيل_يد_بريف_وراب` | `s2sphere.sphere.CellId.prev_wrap` | دالة |
+| `س_2_سفير_سفير_سيل_يد_بوس` | `s2sphere.sphere.CellId.pos` | دالة |
+| `س_2_سفير_سفير_سيل_يد_تشيلد` | `s2sphere.sphere.CellId.child` | دالة |
+| `س_2_سفير_سفير_سيل_يد_تشيلد_بداية` | `s2sphere.sphere.CellId.child_begin` | دالة |
+| `س_2_سفير_سفير_سيل_يد_تشيلد_نهاية` | `s2sphere.sphere.CellId.child_end` | دالة |
+| `س_2_سفير_سفير_سيل_يد_تشيلدرين` | `s2sphere.sphere.CellId.children` | دالة |
+| `س_2_سفير_سفير_سيل_يد_جلب_حجم_يج` | `s2sphere.sphere.CellId.get_size_ij` | دالة |
+| `س_2_سفير_سفير_سيل_يد_جلب_سينتير_سي_تي` | `s2sphere.sphere.CellId.get_center_si_ti` | دالة |
+| `س_2_سفير_سفير_سيل_يد_جلب_سينتير_وف` | `s2sphere.sphere.CellId.get_center_uv` | دالة |
+| `س_2_سفير_سفير_سيل_يد_جلب_فيرتيكس_نيغبورس` | `s2sphere.sphere.CellId.get_vertex_neighbors` | دالة |
+| `س_2_سفير_سفير_سيل_يد_جلب_كل_نيغبورس` | `s2sphere.sphere.CellId.get_all_neighbors` | دالة |
+| `س_2_سفير_سفير_سيل_يد_جلب_يدج_نيغبورس` | `s2sphere.sphere.CellId.get_edge_neighbors` | دالة |
+| `س_2_سفير_سفير_سيل_يد_ست_إلى_وف` | `s2sphere.sphere.CellId.st_to_uv` | دالة |
+| `س_2_سفير_سفير_سيل_يد_ست_إلى_يج` | `s2sphere.sphere.CellId.st_to_ij` | دالة |
+| `س_2_سفير_سفير_سيل_يد_فاك` | `s2sphere.sphere.CellId.face` | دالة |
+| `س_2_سفير_سفير_سيل_يد_فروم_بوينت` | `s2sphere.sphere.CellId.from_point` | دالة |
+| `س_2_سفير_سفير_سيل_يد_فروم_توكين` | `s2sphere.sphere.CellId.from_token` | دالة |
+| `س_2_سفير_سفير_سيل_يد_فروم_فاك_بوس_ليفيل` | `s2sphere.sphere.CellId.from_face_pos_level` | دالة |
+| `س_2_سفير_سفير_سيل_يد_فروم_فاك_يج` | `s2sphere.sphere.CellId.from_face_ij` | دالة |
+| `س_2_سفير_سفير_سيل_يد_فروم_فاك_يج_سام` | `s2sphere.sphere.CellId.from_face_ij_same` | دالة |
+| `س_2_سفير_سفير_سيل_يد_فروم_فاك_يج_وراب` | `s2sphere.sphere.CellId.from_face_ij_wrap` | دالة |
+| `س_2_سفير_سفير_سيل_يد_فروم_لات_لنج` | `s2sphere.sphere.CellId.from_lat_lng` | دالة |
+| `س_2_سفير_سفير_سيل_يد_لاشيء` | `s2sphere.sphere.CellId.none` | دالة |
+| `س_2_سفير_سفير_سيل_يد_لسب` | `s2sphere.sphere.CellId.lsb` | دالة |
+| `س_2_سفير_سفير_سيل_يد_لسب_فور_ليفيل` | `s2sphere.sphere.CellId.lsb_for_level` | دالة |
+| `س_2_سفير_سفير_سيل_يد_ليفيل` | `s2sphere.sphere.CellId.level` | دالة |
+| `س_2_سفير_سفير_سيل_يد_مدى_أدنى` | `s2sphere.sphere.CellId.range_min` | دالة |
+| `س_2_سفير_سفير_سيل_يد_مدى_أقصى` | `s2sphere.sphere.CellId.range_max` | دالة |
+| `س_2_سفير_سفير_سيل_يد_نهاية` | `s2sphere.sphere.CellId.end` | دالة |
+| `س_2_سفير_سفير_سيل_يد_هل_فاك` | `s2sphere.sphere.CellId.is_face` | دالة |
+| `س_2_سفير_سفير_سيل_يد_هل_فاليد` | `s2sphere.sphere.CellId.is_valid` | دالة |
+| `س_2_سفير_سفير_سيل_يد_هل_ليف` | `s2sphere.sphere.CellId.is_leaf` | دالة |
+| `س_2_سفير_سفير_سيل_يد_والك` | `s2sphere.sphere.CellId.walk` | دالة |
+| `س_2_سفير_سفير_سيل_يد_والك_فاست` | `s2sphere.sphere.CellId.walk_fast` | دالة |
+| `س_2_سفير_سفير_سيل_يد_وف_إلى_ست` | `s2sphere.sphere.CellId.uv_to_st` | دالة |
+| `س_2_سفير_سفير_سيل_يد_يحتوي` | `s2sphere.sphere.CellId.contains` | دالة |
+| `س_2_سفير_سفير_سيل_يد_يد` | `s2sphere.sphere.CellId.id` | دالة |
+| `س_2_سفير_سفير_سيل_يد_ينتيرسيكتس` | `s2sphere.sphere.CellId.intersects` | دالة |
+| `س_2_سفير_سفير_سيل_يكساكت_اري` | `s2sphere.sphere.Cell.exact_area` | دالة |
+| `س_2_سفير_سفير_سيمبل_كروسينج` | `s2sphere.sphere.simple_crossing` | دالة |
+| `س_2_سفير_سفير_سيمبل_كو` | `s2sphere.sphere.simple_ccw` | دالة |
+| `س_2_سفير_سفير_طول_متري` | `s2sphere.sphere.LengthMetric` | دالة |
+| `س_2_سفير_سفير_فاك_كسيز_إلى_وف` | `s2sphere.sphere.face_xyz_to_uv` | دالة |
+| `س_2_سفير_سفير_فاك_وف_إلى_كسيز` | `s2sphere.sphere.face_uv_to_xyz` | دالة |
+| `س_2_سفير_سفير_فاليد_فاك_كسيز_إلى_وف` | `s2sphere.sphere.valid_face_xyz_to_uv` | دالة |
+| `س_2_سفير_سفير_كاب` | `s2sphere.sphere.Cap` | دالة |
+| `س_2_سفير_سفير_كاب_أضف_بوينت` | `s2sphere.sphere.Cap.add_point` | دالة |
+| `س_2_سفير_سفير_كاب_ابروكس_يكوالس` | `s2sphere.sphere.Cap.approx_equals` | دالة |
+| `س_2_سفير_سفير_كاب_اري` | `s2sphere.sphere.Cap.area` | دالة |
+| `س_2_سفير_سفير_كاب_اكسيس` | `s2sphere.sphere.Cap.axis` | دالة |
+| `س_2_سفير_سفير_كاب_انجل` | `s2sphere.sphere.Cap.angle` | دالة |
+| `س_2_سفير_سفير_كاب_جلب_ريكت_باوند` | `s2sphere.sphere.Cap.get_rect_bound` | دالة |
+| `س_2_سفير_سفير_كاب_جلب_كاب_باوند` | `s2sphere.sphere.Cap.get_cap_bound` | دالة |
+| `س_2_سفير_سفير_كاب_جلب_هيغت_فور_انجل` | `s2sphere.sphere.Cap.get_height_for_angle` | دالة |
+| `س_2_سفير_سفير_كاب_فروم_اكسيس_اري` | `s2sphere.sphere.Cap.from_axis_area` | دالة |
+| `س_2_سفير_سفير_كاب_فروم_اكسيس_انجل` | `s2sphere.sphere.Cap.from_axis_angle` | دالة |
+| `س_2_سفير_سفير_كاب_فروم_اكسيس_هيغت` | `s2sphere.sphere.Cap.from_axis_height` | دالة |
+| `س_2_سفير_سفير_كاب_فول` | `s2sphere.sphere.Cap.full` | دالة |
+| `س_2_سفير_سفير_كاب_كومبليمينت` | `s2sphere.sphere.Cap.complement` | دالة |
+| `س_2_سفير_سفير_كاب_مي_ينتيرسيكت` | `s2sphere.sphere.Cap.may_intersect` | دالة |
+| `س_2_سفير_سفير_كاب_هل_فاليد` | `s2sphere.sphere.Cap.is_valid` | دالة |
+| `س_2_سفير_سفير_كاب_هل_فول` | `s2sphere.sphere.Cap.is_full` | دالة |
+| `س_2_سفير_سفير_كاب_هل_يمبتي` | `s2sphere.sphere.Cap.is_empty` | دالة |
+| `س_2_سفير_سفير_كاب_هيغت` | `s2sphere.sphere.Cap.height` | دالة |
+| `س_2_سفير_سفير_كاب_يحتوي` | `s2sphere.sphere.Cap.contains` | دالة |
+| `س_2_سفير_سفير_كاب_يكسبانديد` | `s2sphere.sphere.Cap.expanded` | دالة |
+| `س_2_سفير_سفير_كاب_يمبتي` | `s2sphere.sphere.Cap.empty` | دالة |
+| `س_2_سفير_سفير_كاب_ينتيرسيكتس` | `s2sphere.sphere.Cap.intersects` | دالة |
+| `س_2_سفير_سفير_كاب_ينتيريور_يحتوي` | `s2sphere.sphere.Cap.interior_contains` | دالة |
+| `س_2_سفير_سفير_كاب_ينتيريور_ينتيرسيكتس` | `s2sphere.sphere.Cap.interior_intersects` | دالة |
+| `س_2_سفير_سفير_كسيز_إلى_فاك_وف` | `s2sphere.sphere.xyz_to_face_uv` | دالة |
+| `س_2_سفير_سفير_لات_لنج` | `s2sphere.sphere.LatLng` | دالة |
+| `س_2_سفير_سفير_لات_لنج_إلى_بوينت` | `s2sphere.sphere.LatLng.to_point` | دالة |
+| `س_2_سفير_سفير_لات_لنج_ابروكس_يكوالس` | `s2sphere.sphere.LatLng.approx_equals` | دالة |
+| `س_2_سفير_سفير_لات_لنج_افتراضي` | `s2sphere.sphere.LatLng.default` | دالة |
+| `س_2_سفير_سفير_لات_لنج_جلب_ديستانك` | `s2sphere.sphere.LatLng.get_distance` | دالة |
+| `س_2_سفير_سفير_لات_لنج_ريكت` | `s2sphere.sphere.LatLngRect` | دالة |
+| `س_2_سفير_سفير_لات_لنج_ريكت_ابروكس_يكوالس` | `s2sphere.sphere.LatLngRect.approx_equals` | دالة |
+| `س_2_سفير_سفير_لات_لنج_ريكت_اتحاد` | `s2sphere.sphere.LatLngRect.union` | دالة |
+| `س_2_سفير_سفير_لات_لنج_ريكت_اري` | `s2sphere.sphere.LatLngRect.area` | دالة |
+| `س_2_سفير_سفير_لات_لنج_ريكت_التفاف_ويث_كاب` | `s2sphere.sphere.LatLngRect.convolve_with_cap` | دالة |
+| `س_2_سفير_سفير_لات_لنج_ريكت_تقاطع` | `s2sphere.sphere.LatLngRect.intersection` | دالة |
+| `س_2_سفير_سفير_لات_لنج_ريكت_جلب_حجم` | `s2sphere.sphere.LatLngRect.get_size` | دالة |
+| `س_2_سفير_سفير_لات_لنج_ريكت_جلب_سينتير` | `s2sphere.sphere.LatLngRect.get_center` | دالة |
+| `س_2_سفير_سفير_لات_لنج_ريكت_جلب_فيرتيكس` | `s2sphere.sphere.LatLngRect.get_vertex` | دالة |
+| `س_2_سفير_سفير_لات_لنج_ريكت_جلب_كاب_باوند` | `s2sphere.sphere.LatLngRect.get_cap_bound` | دالة |
+| `س_2_سفير_سفير_لات_لنج_ريكت_فروم_بوينت` | `s2sphere.sphere.LatLngRect.from_point` | دالة |
+| `س_2_سفير_سفير_لات_لنج_ريكت_فروم_بوينت_زوج` | `s2sphere.sphere.LatLngRect.from_point_pair` | دالة |
+| `س_2_سفير_سفير_لات_لنج_ريكت_فروم_سينتير_حجم` | `s2sphere.sphere.LatLngRect.from_center_size` | دالة |
+| `س_2_سفير_سفير_لات_لنج_ريكت_فول` | `s2sphere.sphere.LatLngRect.full` | دالة |
+| `س_2_سفير_سفير_لات_لنج_ريكت_فول_لات` | `s2sphere.sphere.LatLngRect.full_lat` | دالة |
+| `س_2_سفير_سفير_لات_لنج_ريكت_فول_لنج` | `s2sphere.sphere.LatLngRect.full_lng` | دالة |
+| `س_2_سفير_سفير_لات_لنج_ريكت_لات` | `s2sphere.sphere.LatLngRect.lat` | دالة |
+| `س_2_سفير_سفير_لات_لنج_ريكت_لات_لو` | `s2sphere.sphere.LatLngRect.lat_lo` | دالة |
+| `س_2_سفير_سفير_لات_لنج_ريكت_لات_هي` | `s2sphere.sphere.LatLngRect.lat_hi` | دالة |
+| `س_2_سفير_سفير_لات_لنج_ريكت_لنج` | `s2sphere.sphere.LatLngRect.lng` | دالة |
+| `س_2_سفير_سفير_لات_لنج_ريكت_لنج_لو` | `s2sphere.sphere.LatLngRect.lng_lo` | دالة |
+| `س_2_سفير_سفير_لات_لنج_ريكت_لنج_هي` | `s2sphere.sphere.LatLngRect.lng_hi` | دالة |
+| `س_2_سفير_سفير_لات_لنج_ريكت_لو` | `s2sphere.sphere.LatLngRect.lo` | دالة |
+| `س_2_سفير_سفير_لات_لنج_ريكت_مي_ينتيرسيكت` | `s2sphere.sphere.LatLngRect.may_intersect` | دالة |
+| `س_2_سفير_سفير_لات_لنج_ريكت_هل_بوينت` | `s2sphere.sphere.LatLngRect.is_point` | دالة |
+| `س_2_سفير_سفير_لات_لنج_ريكت_هل_فاليد` | `s2sphere.sphere.LatLngRect.is_valid` | دالة |
+| `س_2_سفير_سفير_لات_لنج_ريكت_هل_فول` | `s2sphere.sphere.LatLngRect.is_full` | دالة |
+| `س_2_سفير_سفير_لات_لنج_ريكت_هل_يمبتي` | `s2sphere.sphere.LatLngRect.is_empty` | دالة |
+| `س_2_سفير_سفير_لات_لنج_ريكت_هي` | `s2sphere.sphere.LatLngRect.hi` | دالة |
+| `س_2_سفير_سفير_لات_لنج_ريكت_يحتوي` | `s2sphere.sphere.LatLngRect.contains` | دالة |
+| `س_2_سفير_سفير_لات_لنج_ريكت_يكسبانديد` | `s2sphere.sphere.LatLngRect.expanded` | دالة |
+| `س_2_سفير_سفير_لات_لنج_ريكت_يمبتي` | `s2sphere.sphere.LatLngRect.empty` | دالة |
+| `س_2_سفير_سفير_لات_لنج_ريكت_ينتيرسيكتس` | `s2sphere.sphere.LatLngRect.intersects` | دالة |
+| `س_2_سفير_سفير_لات_لنج_ريكت_ينتيرسيكتس_لات_يدج` | `s2sphere.sphere.LatLngRect.intersects_lat_edge` | دالة |
+| `س_2_سفير_سفير_لات_لنج_ريكت_ينتيرسيكتس_لنج_يدج` | `s2sphere.sphere.LatLngRect.intersects_lng_edge` | دالة |
+| `س_2_سفير_سفير_لات_لنج_ريكت_ينتيريور_يحتوي` | `s2sphere.sphere.LatLngRect.interior_contains` | دالة |
+| `س_2_سفير_سفير_لات_لنج_ريكت_ينتيريور_ينتيرسيكتس` | `s2sphere.sphere.LatLngRect.interior_intersects` | دالة |
+| `س_2_سفير_سفير_لات_لنج_فروم_انجليس` | `s2sphere.sphere.LatLng.from_angles` | دالة |
+| `س_2_سفير_سفير_لات_لنج_فروم_بوينت` | `s2sphere.sphere.LatLng.from_point` | دالة |
+| `س_2_سفير_سفير_لات_لنج_فروم_ديجريس` | `s2sphere.sphere.LatLng.from_degrees` | دالة |
+| `س_2_سفير_سفير_لات_لنج_فروم_راديانس` | `s2sphere.sphere.LatLng.from_radians` | دالة |
+| `س_2_سفير_سفير_لات_لنج_لات` | `s2sphere.sphere.LatLng.lat` | دالة |
+| `س_2_سفير_سفير_لات_لنج_لاتيتود` | `s2sphere.sphere.LatLng.latitude` | دالة |
+| `س_2_سفير_سفير_لات_لنج_لنج` | `s2sphere.sphere.LatLng.lng` | دالة |
+| `س_2_سفير_سفير_لات_لنج_لونجيتود` | `s2sphere.sphere.LatLng.longitude` | دالة |
+| `س_2_سفير_سفير_لات_لنج_نورماليزيد` | `s2sphere.sphere.LatLng.normalized` | دالة |
+| `س_2_سفير_سفير_لات_لنج_هل_فاليد` | `s2sphere.sphere.LatLng.is_valid` | دالة |
+| `س_2_سفير_سفير_لات_لنج_ينفاليد` | `s2sphere.sphere.LatLng.invalid` | دالة |
+| `س_2_سفير_سفير_متري` | `s2sphere.sphere.Metric` | دالة |
+| `س_2_سفير_سفير_متري_جلب_أدنى_ليفيل` | `s2sphere.sphere.Metric.get_min_level` | دالة |
+| `س_2_سفير_سفير_متري_جلب_أقصى_ليفيل` | `s2sphere.sphere.Metric.get_max_level` | دالة |
+| `س_2_سفير_سفير_متري_جلب_قيمة` | `s2sphere.sphere.Metric.get_value` | دالة |
+| `س_2_سفير_سفير_متري_جلب_كلوسيست_ليفيل` | `s2sphere.sphere.Metric.get_closest_level` | دالة |
+| `س_2_سفير_سفير_متري_ديريف` | `s2sphere.sphere.Metric.deriv` | دالة |
+| `س_2_سفير_سفير_هل_ونيت_طول` | `s2sphere.sphere.is_unit_length` | دالة |
+| `س_2_سفير_سفير_ورثو` | `s2sphere.sphere.ortho` | دالة |
+| `س_2_سفير_سفير_وريجين` | `s2sphere.sphere.origin` | دالة |
+| `س_2_سفير_سفير_ينتيرفال` | `s2sphere.sphere.Interval` | دالة |
+| `س_2_سفير_سفير_ينتيرفال_باوند` | `s2sphere.sphere.Interval.bound` | دالة |
+| `س_2_سفير_سفير_ينتيرفال_باوندس` | `s2sphere.sphere.Interval.bounds` | دالة |
+| `س_2_سفير_سفير_ينتيرفال_لو` | `s2sphere.sphere.Interval.lo` | دالة |
+| `س_2_سفير_سفير_ينتيرفال_هي` | `s2sphere.sphere.Interval.hi` | دالة |
+| `س_2_سفير_سفير_ينتيرفال_يمبتي` | `s2sphere.sphere.Interval.empty` | دالة |
+| `س_2_سفير_SWAP_MASK` | `s2sphere.SWAP_MASK` | ثابت |
+| `س_2_سفير_سفير_SWAP_MASK` | `s2sphere.sphere.SWAP_MASK` | ثابت |
+| `س_2_سفير_سفير_سيل_يد_FACE_BITS` | `s2sphere.sphere.CellId.FACE_BITS` | ثابت |
+| `س_2_سفير_سفير_سيل_يد_MAX_LEVEL` | `s2sphere.sphere.CellId.MAX_LEVEL` | ثابت |
+| `س_2_سفير_سفير_سيل_يد_MAX_SIZE` | `s2sphere.sphere.CellId.MAX_SIZE` | ثابت |
+| `س_2_سفير_سفير_سيل_يد_NUM_FACES` | `s2sphere.sphere.CellId.NUM_FACES` | ثابت |
+| `س_2_سفير_سفير_سيل_يد_POS_BITS` | `s2sphere.sphere.CellId.POS_BITS` | ثابت |
+| `س_2_سفير_سفير_سيل_يد_TAN_بروجيكتيون` | `s2sphere.sphere.CellId.TAN_PROJECTION` | ثابت |
+| `س_2_سفير_سفير_سيل_يد_WRAP_وفسيت` | `s2sphere.sphere.CellId.WRAP_OFFSET` | ثابت |
+| `س_2_سفير_سفير_سيل_يد_بروجيكتيون` | `s2sphere.sphere.CellId.PROJECTION` | ثابت |
+| `س_2_سفير_سفير_سيل_يد_كوادراتيك_بروجيكتيون` | `s2sphere.sphere.CellId.QUADRATIC_PROJECTION` | ثابت |
+| `س_2_سفير_سفير_سيل_يد_لينير_بروجيكتيون` | `s2sphere.sphere.CellId.LINEAR_PROJECTION` | ثابت |
+| `س_2_سفير_سفير_كاب_ROUND_UP` | `s2sphere.sphere.Cap.ROUND_UP` | ثابت |
+| `س_2_سفير_سفير_لوكوب_BITS` | `s2sphere.sphere.LOOKUP_BITS` | ثابت |
+| `س_2_سفير_سفير_ينفيرت_MASK` | `s2sphere.sphere.INVERT_MASK` | ثابت |
+| `س_2_سفير_لوكوب_BITS` | `s2sphere.LOOKUP_BITS` | ثابت |
+| `س_2_سفير_ينفيرت_MASK` | `s2sphere.INVERT_MASK` | ثابت |
