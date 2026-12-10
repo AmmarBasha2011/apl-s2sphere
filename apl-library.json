@@ -3,7 +3,7 @@
  "package": "s2sphere",
  "version": "1.0.0",
  "title": "مكتبة s2sphere للغة APL",
- "description": "مكتبة s2sphere للغة APL. كلمات عربية للغة APL تلف حزمة s2sphere.",
+ "description": "هندسة الكرة الأرضية بأسماء عربية: الزوايا والمساحات والخلية.",
  "entry": "s2sphere_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
